@@ -1,0 +1,26 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Generated vector database and extracted data
+*.faiss
+extracted_text.txt
+
+# Evaluation output
+evaluation_reports/
+
+# Temporary files
+*.tmp
+.DS_Store
+
+# Local PDF documents
+data/

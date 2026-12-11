@@ -1,0 +1,254 @@
+[
+    {
+        "question": "What is an earthquake?",
+        "relevant_pages": [
+            2
+        ],
+        "expected_answer": "An earthquake is the sudden shaking of the Earth's crust. Its impact is sudden and there is hardly any warning, making it impossible to predict."
+    },
+    {
+        "question": "How is the Earth's crust structured according to the module?",
+        "relevant_pages": [
+            2
+        ],
+        "expected_answer": "The Earth's crust is a rocky layer with varying thickness, from about 10 kilometres under the sea to 65 kilometres under continents. It is not one continuous piece; it consists of portions called plates."
+    },
+    {
+        "question": "What does the theory of plate tectonics explain?",
+        "relevant_pages": [
+            2
+        ],
+        "expected_answer": "The theory holds that tectonic plates ride up on the mantle and are driven by mechanisms that may include thermal convection currents. When plates contact each other, stress develops in the crust."
+    },
+    {
+        "question": "What are the three types of movement along tectonic plate boundaries?",
+        "relevant_pages": [
+            2
+        ],
+        "expected_answer": "The three types are plates pulling away from each other, pushing against one another, and sliding sideways relative to each other."
+    },
+    {
+        "question": "Name the seven major tectonic plates mentioned in the module.",
+        "relevant_pages": [
+            2
+        ],
+        "expected_answer": "The seven major plates are the Eurasian Plate, Indo-Australian Plate, Pacific Plate, North American Plate, South American Plate, African Plate and Antarctic Plate."
+    },
+    {
+        "question": "Differentiate between convergent, divergent and transform boundaries.",
+        "relevant_pages": [
+            2
+        ],
+        "expected_answer": "At convergent boundaries, plates collide and mountains may form. At divergent boundaries, two plates move away from each other and rifts are created. At transform boundaries, two plates move side by side in the same or opposite directions."
+    },
+    {
+        "question": "What are faults, and how are they associated with earthquakes?",
+        "relevant_pages": [
+            3
+        ],
+        "expected_answer": "Faults are areas of stress at plate boundaries where accumulated energy is released by slipping or rupturing. A rupture along a fault generates seismic waves."
+    },
+    {
+        "question": "What are the focus and epicentre of an earthquake?",
+        "relevant_pages": [
+            3
+        ],
+        "expected_answer": "The focus is the point of rupture where the earthquake originates, which may be near the surface or deep below it. The epicentre is the point on the Earth's surface directly above the focus."
+    },
+    {
+        "question": "What are seismic waves, and what are their two main types?",
+        "relevant_pages": [
+            3
+        ],
+        "expected_answer": "Seismic waves are waves through which the strain energy released during an earthquake travels in all directions through the Earth's layers. They are classified into body waves and surface waves."
+    },
+    {
+        "question": "What are P-waves?",
+        "relevant_pages": [
+            3
+        ],
+        "expected_answer": "P-waves are primary waves, also called push-and-pull waves. They are the fastest seismic waves, and particles vibrate in the direction of wave propagation."
+    },
+    {
+        "question": "What are S-waves, and how do particle vibrations occur in them?",
+        "relevant_pages": [
+            3
+        ],
+        "expected_answer": "S-waves are secondary waves. In these waves, particles vibrate at right angles to the direction of wave propagation. S-waves do not travel through liquids."
+    },
+    {
+        "question": "What are L-waves, and when are they recorded?",
+        "relevant_pages": [
+            3
+        ],
+        "expected_answer": "L-waves are long waves or surface waves. They are sluggish and are recorded only after the arrival of P-waves and S-waves."
+    },
+    {
+        "question": "Which seismic waves are associated with maximum damage to structures, according to the module?",
+        "relevant_pages": [
+            3
+        ],
+        "expected_answer": "The module states that S-waves in association with the effects of Love waves cause maximum damage to structures."
+    },
+    {
+        "question": "What is a seismograph, and what is a seismogram?",
+        "relevant_pages": [
+            4
+        ],
+        "expected_answer": "A seismograph is an instrument used to record the motion of seismic waves. The record produced by the instrument is called a seismogram."
+    },
+    {
+        "question": "What are the three main components of a seismograph?",
+        "relevant_pages": [
+            4
+        ],
+        "expected_answer": "A seismograph has three components: the sensor, the recorder and the timer."
+    },
+    {
+        "question": "Explain the principle of a pendulum-type seismograph.",
+        "relevant_pages": [
+            4
+        ],
+        "expected_answer": "A pen attached to an oscillating simple pendulum marks on chart paper held on a drum rotating at constant speed. A magnet around the string provides damping to control the amplitude of oscillations."
+    },
+    {
+        "question": "How are vertical ground oscillations measured in a pendulum-type seismograph?",
+        "relevant_pages": [
+            4
+        ],
+        "expected_answer": "For measuring vertical oscillations, the string pendulum is replaced with a spring pendulum oscillating about a fulcrum."
+    },
+    {
+        "question": "What is the magnitude of an earthquake, and which scale is commonly used to measure it?",
+        "relevant_pages": [
+            5
+        ],
+        "expected_answer": "Magnitude is a quantitative measure of the actual size of an earthquake. The commonly used magnitude scale proposed by Professor Charles Richter is the Richter scale, also called the Local Magnitude scale."
+    },
+    {
+        "question": "What observations led Charles Richter to propose the Richter magnitude scale?",
+        "relevant_pages": [
+            5
+        ],
+        "expected_answer": "Richter observed that, at the same distance, larger earthquakes produce greater wave amplitudes on seismograms than smaller earthquakes. He also observed that, for a given earthquake, seismograms recorded farther away have smaller wave amplitudes than those recorded nearby."
+    },
+    {
+        "question": "How are earthquakes classified by magnitude in the module?",
+        "relevant_pages": [
+            5
+        ],
+        "expected_answer": "The module classifies earthquakes as Great: magnitude 8 and higher; Major: 7–7.9; Strong: 6–6.6; Moderate: 5–5.9; Light: 4–4.9; Minor: 3–3.9; and Very Minor: below 3.0."
+    },
+    {
+        "question": "What is earthquake intensity, and how is it represented?",
+        "relevant_pages": [
+            5
+        ],
+        "expected_answer": "Intensity is a qualitative measure of the actual shaking at a location during an earthquake. It indicates the severity of shaking at that location and is assigned using Roman capital numerals."
+    },
+    {
+        "question": "Name two commonly used earthquake intensity scales and state their range.",
+        "relevant_pages": [
+            5
+        ],
+        "expected_answer": "Two commonly used scales are the Modified Mercalli Intensity (MMI) Scale and the Medvedev–Sponheuer–Karnik (MSK) Scale. Both range from I, the least perceptible, to XII, the most severe."
+    },
+    {
+        "question": "What three features are considered when assigning earthquake intensity?",
+        "relevant_pages": [
+            5
+        ],
+        "expected_answer": "Earthquake intensity scales are based on people's and animals' perception, the performance of buildings, and changes to natural surroundings."
+    },
+    {
+        "question": "What are isoseismals?",
+        "relevant_pages": [
+            5
+        ],
+        "expected_answer": "Isoseismals are lines joining places with equal seismic intensity. They are used to show the distribution of intensity at different places during an earthquake."
+    },
+    {
+        "question": "Classify earthquakes based on the depth of their focus.",
+        "relevant_pages": [
+            5
+        ],
+        "expected_answer": "Shallow earthquakes have a focus up to 60 km below the surface. Intermediate earthquakes have a focus between 60 and 300 km. Deep-seated earthquakes have a focus between 300 and 700 km."
+    },
+    {
+        "question": "Differentiate between tectonic and non-tectonic earthquakes.",
+        "relevant_pages": [
+            5
+        ],
+        "expected_answer": "Tectonic earthquakes are caused by relative displacements of blocks of the Earth's crust along rupture planes. Non-tectonic earthquakes are caused by events such as volcanic eruptions, atomic explosions, landslides and subsidence."
+    },
+    {
+        "question": "What are the major adverse effects of earthquakes on human settlements and infrastructure?",
+        "relevant_pages": [
+            6
+        ],
+        "expected_answer": "Earthquakes can damage human settlements, buildings, structures and infrastructure such as bridges, elevated roads, railways, water towers, pipelines and electrical generating facilities. They can also disrupt public health systems, transport, communication and water supply."
+    },
+    {
+        "question": "What are the secondary effects of earthquakes?",
+        "relevant_pages": [
+            6
+        ],
+        "expected_answer": "Secondary effects include fires, dam failure, landslides that may block waterways and cause flooding, chemical spills from damaged facilities, and breakdown of communication facilities."
+    },
+    {
+        "question": "What is liquefaction during an earthquake?",
+        "relevant_pages": [
+            6
+        ],
+        "expected_answer": "Liquefaction occurs when earthquake shaking drastically reduces the strength of soil to the point where it can no longer support structures."
+    },
+    {
+        "question": "What are lifeline hazards, and why are lifeline failures serious?",
+        "relevant_pages": [
+            6
+        ],
+        "expected_answer": "Lifelines are networks of facilities such as electrical power and telecommunications, transportation, water and sewage, oil and gas distribution, and waste storage systems. Their failure can have serious economic consequences and adversely affect the environment and quality of life after an earthquake."
+    },
+    {
+        "question": "Differentiate between tsunami and seiche hazards caused by earthquakes.",
+        "relevant_pages": [
+            6
+        ],
+        "expected_answer": "Tsunamis are long-period sea waves produced by rapid vertical sea-floor movements caused by fault rupture during an earthquake. Seiches are earthquake-induced waves in enclosed water bodies such as lakes or reservoirs."
+    },
+    {
+        "question": "What is the Drop, Cover and Hold method, and why is it recommended?",
+        "relevant_pages": [
+            7
+        ],
+        "expected_answer": "Drop, Cover and Hold is a community preparedness safety action recommended by the module as an effective way to protect oneself even during slight earthquake shaking."
+    },
+    {
+        "question": "How do building codes and retrofitting help reduce earthquake risk?",
+        "relevant_pages": [
+            7
+        ],
+        "expected_answer": "The Bureau of Indian Standards has published building codes and guidelines for safe building construction against earthquakes. Existing important buildings such as hospitals, schools and fire stations may need their earthquake safety upgraded using retrofitting techniques."
+    },
+    {
+        "question": "What is the role of public education in earthquake risk reduction?",
+        "relevant_pages": [
+            7
+        ],
+        "expected_answer": "Public education explains the causes and characteristics of earthquakes and preparedness measures. It can be provided through sensitization and training programmes for communities and groups such as architects, engineers, builders, masons, teachers, government functionaries and students."
+    },
+    {
+        "question": "What factors should be considered before constructing an engineered structure in an earthquake-prone area?",
+        "relevant_pages": [
+            7
+        ],
+        "expected_answer": "Buildings should be designed and constructed according to building bylaws, with architectural and engineering inputs to improve design and construction practices. Soil type should be analysed before construction, and building on soft soil should be avoided because such buildings are more likely to be damaged."
+    },
+    {
+        "question": "What precautions are recommended for the foundations of quake-resistant buildings?",
+        "relevant_pages": [
+            7
+        ],
+        "expected_answer": "Structures on loose sediments and weak rocks are at greater risk than structures on hard rocks. Foundations should be excavated to the same level, and the superstructure should be thoroughly tied to the foundations with reinforcement to prevent sliding."
+    }
+]
